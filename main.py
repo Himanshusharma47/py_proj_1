@@ -52,5 +52,5 @@ while num > 0 :
     a += n
     num = num / 10
 
-print(a)
+print("value of a : ", a)
 
